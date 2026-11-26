@@ -34,7 +34,7 @@ public class BigramModelTester {
         if (!Arrays.equals(voc, new String[]{"love", "all", "you", "need", "is"})) {
             System.out.println("Error 1.2");
         }
-        /* 
+        
         int[][] counts = sG.buildCountsArray(ALL_YOU_NEED_FILENAME, voc);
         if (counts[0][0] != 3) { // count of "love love"
             System.out.println("Error 2.1");
@@ -42,7 +42,7 @@ public class BigramModelTester {
         if (counts[1][2] != 3) { // count of "all you"
             System.out.println("Error 2.2");
         }
-
+        /* 
         sG.initModel(ALL_YOU_NEED_FILENAME);
         sG.saveModel(ALL_YOU_NEED_MODEL_DIR);
         sG.loadModel(ALL_YOU_NEED_MODEL_DIR);

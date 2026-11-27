@@ -157,6 +157,21 @@ public class BigramModel {
      */
     public void loadModel(String fileName) throws IOException { // Question 4
         // TODO: implement
+        BufferedReader vocReader = new BufferedReader(new FileReader(fileName + VOC_FILE_SUFFIX));
+        int n = Integer.parseInt(vocReader.readLine().trim().split("\\s+")[0]);
+        this.mVocabulary = new String[n];
+        for (int i = 0; i<n; i++)
+            mVocabulary[i] = vocReader.readLine().trim().split(",")[1];
+        vocReader.close();
+        BufferedReader countsReader = new BufferedReader(new FileReader(fileName + COUNTS_FILE_SUFFIX));
+        this.mBigramCounts = new int[n][n];
+        String line;
+        while ((line = countsReader.readLine())!= null) {
+            String [] arr = line.trim().split("[,:]");
+            this.mBigramCounts[Integer.parseInt(arr[0])][Integer.parseInt(arr[1])] = Integer.parseInt(arr[2]);
+            
+        }
+        countsReader.close();
     }
 
     /*

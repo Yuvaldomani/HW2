@@ -46,7 +46,7 @@ public class BigramModelTester {
         sG.initModel(ALL_YOU_NEED_FILENAME);
         sG.saveModel(ALL_YOU_NEED_MODEL_DIR);
         sG.loadModel(ALL_YOU_NEED_MODEL_DIR);
-        /* 
+        
         if (!Arrays.equals(sG.mVocabulary, new String[]{"love", "all", "you", "need", "is"})) {
             System.out.println("Error 4.1");
         }
@@ -56,7 +56,7 @@ public class BigramModelTester {
         if (sG.mBigramCounts[1][2] != 3) { // count of "all you"
             System.out.println("Error 4.3");
         }
-
+        /* 
         if (!sG.isLegalSentence("love is all")) {
             System.out.println("Error 5.1");
         }

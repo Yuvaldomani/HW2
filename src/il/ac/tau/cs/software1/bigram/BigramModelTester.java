@@ -56,7 +56,7 @@ public class BigramModelTester {
         if (sG.mBigramCounts[1][2] != 3) { // count of "all you"
             System.out.println("Error 4.3");
         }
-        /* 
+         
         if (!sG.isLegalSentence("love is all")) {
             System.out.println("Error 5.1");
         }
@@ -66,7 +66,7 @@ public class BigramModelTester {
         if (sG.isLegalSentence("love the beatles")) {
             System.out.println("Error 5.3");
         }
-
+        /*
         // The methods below are already implemented, but they rely on your model
         if (sG.getWordIndex("love") != 0) {
             System.out.println("Error 6.1");

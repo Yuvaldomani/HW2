@@ -66,7 +66,7 @@ public class BigramModelTester {
         if (sG.isLegalSentence("love the beatles")) {
             System.out.println("Error 5.3");
         }
-        /*
+        
         // The methods below are already implemented, but they rely on your model
         if (sG.getWordIndex("love") != 0) {
             System.out.println("Error 6.1");
@@ -94,6 +94,5 @@ public class BigramModelTester {
         }
 
         System.out.println("done!");
-        */
     }
 }

@@ -13,7 +13,7 @@ public class NaiveInventory implements Inventory {
 
 	public NaiveInventory() {
 		// TODO: implement
-		Collectibles = new Collectible[ INITIAL_CAPACITY];
+		Collectibles = new Collectible[INITIAL_CAPACITY];
 	}
 
 	@Override

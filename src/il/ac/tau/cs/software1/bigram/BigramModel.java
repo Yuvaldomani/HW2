@@ -161,7 +161,7 @@ public class BigramModel {
         int n = Integer.parseInt(vocReader.readLine().trim().split("\\s+")[0]);
         this.mVocabulary = new String[n];
         for (int i = 0; i<n; i++)
-            mVocabulary[i] = vocReader.readLine().trim().split(",")[1];
+            mVocabulary[i] = vocReader.readLine().trim().split(",",2)[1];
         vocReader.close();
         BufferedReader countsReader = new BufferedReader(new FileReader(fileName + COUNTS_FILE_SUFFIX));
         this.mBigramCounts = new int[n][n];
